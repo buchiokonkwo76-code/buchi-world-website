@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>buchi world</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <h2>BUCHI WORLD</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contract">contact</a></li>
+               </ul>
+             </nav>
+             <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search BUCHI WORLD...">
+    <button onclick="searchWebsite()">Search</button>
+    <button onclick="resetSearch()">Reset</button>
+</div>
+
+             <section class="hero">
+                <div class="card" id="announcementBox" style="display:none;">
+    <h2 id="showTitle"></h2>
+    <p id="showMessage"></p>
+</div>
+                <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search BUCHI WORLD...">
+    <button onclick="searchWebsite()">Search</button>
+</div>
+                    <h1>welcome to BUCHI WORLD</h1>
+                        <p>Explore the world of BUCHI WORLD.</p>
+                            <button>Explore more</button>
+                </section>
+
+                <section class="services">
+    <h2>Explore BUCHI WORLD</h2>
+
+    <div class="card-container">
+
+        <div class="card" onclick="window.location.href='gaming.html'">
+            <img src="gaming.jpg" alt="Gaming">
+            <h3>🎮 Gaming</h3>
+            <p>Discover the world of gaming.</p>
+        </div>
+    <div class="card" onclick="alert('Welcome to Entertainment on BUCHI WORLD!')">
+    <img src="entertainment.jpg" alt="Entertainment">
+    <h3>🌍 Entertainment</h3>
+    <p>Enjoy exciting digital experiences.</p>
+    </div>
+      <div class="card" onclick="window.location.href='technology.html'">
+    <img src="technology.jpg" alt="Technology">
+    <h3>💻 Technology</h3>
+    <p>Explore technology and innovation.</p>
+</div>
+
+    </div>
+</section>
+        <h2>About Buchi World</h2>
+        <p>Welcome to my personal website. Explore technology, gaming and creativity.</p>
+        <button>Explore BUCHI WORLD</button>
+        <h1>Welcome to My World</h1>
+    <p> This is my personal Website Where i share my interests,creativity and ideas.welcome!</p>
+    <script>
+function searchWebsite() {
+    let query = document.getElementById("searchInput").value.toLowerCase();
+
+    if (query.includes("gaming")) {
+        window.location.href = "gaming.html";
+    } 
+    else if (query.includes("technology")) {
+        window.location.href = "technology.html";
+    }
+    else if (query.includes("smartphone")) {
+        window.location.href = "smartphones.html";
+    }
+    else if (query.includes("computer")) {
+        window.location.href = "computers.html";
+    }
+    else if (query.includes("ai")) {
+        window.location.href = "ai-robotics.html";
+    }
+    else if (query.includes("news")) {
+        window.location.href = "tech-news.html";
+    }
+    else {
+        alert("Sorry! No matching page found.");
+    }
+}
+</script>
+<script>
+let title = localStorage.getItem("announcementTitle");
+let message = localStorage.getItem("announcementText");
+
+if (title && message) {
+    document.getElementById("showTitle").textContent = title;
+    document.getElementById("showMessage").textContent = message;
+    document.getElementById("announcementBox").style.display = "block";
+}
+</script>
+    </body>    
+    <script>
+     
+function searchWebsite() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card) {
+        if (card.innerText.toLowerCase().includes(input)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+}
+
+function resetSearch() {
+    document.getElementById("searchInput").value = "";
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(function(card) {
+        card.style.display = "block";
+    });
+}
+</script>
+    <footer>
+    <p>© 2026 BUCHI WORLD. All Rights Reserved.</p>
+</footer>
+    </html>
+
