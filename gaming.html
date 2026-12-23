@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BUCHI WORLD - Gaming</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>🎮 BUCHI WORLD GAMING</h2>
+        <a href="index.html">Home</a>
+        <a href="index.html">Home</a>
+<a href="#shooting">Shooting</a>
+<a href="#racing">Racing</a>
+<a href="#adventure">Adventure</a>
+<a href="#about">About</a>
+    </nav>
+
+    <section class="hero">
+        <h1>ENTER THE GAMING WORLD</h1>
+        <p>Explore amazing games, discover new adventures and experience the ultimate gaming world.</p>
+    </section>
+
+    <section>
+        <h2>Explore Gaming</h2>
+        <p>Your gaming world starts here!</p>
+    </section>
+    <section>
+    <h2>FEATURED GAMES</h2>
+
+    <div class="card-container">
+
+        <div class="card" id="shooting" onclick="window.location.href='shooting.html'">
+            <h3>🎯 Shooting Games</h3>
+           <img src="shooting.jpg" alt="Shooting Games" onclick="enlargeImage(this)"> 
+            <p>Discover exciting shooting adventures.</p>
+        </div>
+
+        <div class="card" id="racing" onclick="window.location.href='racing.html'">
+            <h3>🏎️ Racing Games</h3>
+           <img src="racing.jpg" alt="Racing Games" onclick="enlargeImage(this)"> 
+            <p>Experience thrilling racing action.</p>
+        </div>
+
+        <div class="card" id="adventure">
+            <h3>🌍 Adventure Games</h3>
+            <img src="adventure.jpg" alt="Adventure Games" onclick="enlargeImage(this)">
+            <p>Explore amazing virtual worlds.</p>
+        </div>
+
+    </div>
+</section>
+
+    <footer>
+        <section id="about">
+    <h2>ABOUT BUCHI WORLD GAMING</h2>
+    <p>BUCHI WORLD is a place for gaming lovers to discover exciting games, adventures and entertainment.</p>
+</section>
+        <p>© 2026 BUCHI WORLD. All Rights Reserved.</p>
+    </footer>
+
+</body>
+<div id="imageViewer" style="display:none;">
+    <button onclick="closeViewer()">✕ Close</button>
+    <img id="largeImage" src="" alt="Enlarged game image">
+</div>
+<script>function closeViewer() {
+    document.getElementById("imageViewer").style.display = "none";
+}
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closeViewer();
+    }
+});
+function enlargeImage(img) {
+    document.getElementById("imageViewer").style.display = "flex";
+document.getElementById("largeImage").src = img.src;
+}
+</script>
+</html>
